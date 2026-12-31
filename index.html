@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="pt-BR">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  />
+  <meta
+    http-equiv="Content-Security-Policy"
+    content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'"
+  />
+  <title>Waguri Agents · DEV e QA</title>
+  <link rel="icon" href="assets/waguri-mark.svg" /><link
+    rel="stylesheet"
+    href="style.css"
+  />
+  <script type="module" src="app.mjs"></script>
+  <body>
+    <header>
+      <img src="assets/waguri-wordmark.svg" width="96" alt="Waguri" /> Agents<a
+        href="https://github.com/mariathdev/WaguriAgents"
+        >Código no GitHub ↗</a
+      >
+    </header>
+    <main>
+      <small>Checkout &nbsp; / &nbsp; Tarefa 042</small>
+      <h1>Quando o frete é grátis?</h1>
+      <p id="ticket"></p>
+      <nav aria-label="Rodadas">
+        <button>01 &nbsp; Primeira entrega</button
+        ><button>02 &nbsp; Correção</button>
+      </nav>
+      <section aria-live="polite">
+        <article>
+          <small>DEV · Regra proposta</small>
+          <pre><code></code></pre>
+          <small>QA · Resultado dos testes</small>
+          <h2></h2>
+          <p id="reason"></p>
+          <button id="step"></button>
+        </article>
+        <div>
+          <table>
+            <thead>
+              <tr>
+                <th>Subtotal</th>
+                <th>Esperado</th>
+                <th>Obtido</th>
+                <th>Teste</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <span>Simulação local · Sem chamadas de IA</span
+      ><a href="https://waguri.dev/">Desenvolvido por waguri.dev</a>
+    </footer>
+  </body>
+</html>
