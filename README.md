@@ -7,6 +7,15 @@
 
 Uma loja fictícia oferece frete grátis **a partir de R$ 200**. O DEV implementa a condição `subtotal > 20000`, em centavos. Uma compra de R$ 200,01 passa. A de R$ 200,00 ainda paga frete.
 
+<details>
+<summary>A fronteira dos R$ 200</summary>
+
+Compare a regra que dispara a correção com o teste que impede a aprovação de uma cobrança indevida.
+
+[Orquestração](workflow.mjs) · [Casos de teste](workflow.test.mjs)
+
+</details>
+
 ## O ciclo de correção
 
 | Subtotal | Frete esperado | Primeira entrega | Após a correção |
@@ -49,4 +58,4 @@ O [adaptador local](local.mjs) cria duas conversas independentes por rodada. O m
 
 Construí este exemplo do zero para demonstrar a orquestração entre desenvolvimento e QA. A tarefa, as regras e os dados são fictícios. O exercício cobre uma regra de negócio pequena e não altera repositórios nem faz deploy.
 
-<p align="center"><sub>Desenvolvido por <a href="https://waguri.dev/">waguri.dev</a></sub></p>
+<p align="center"><a href="https://waguri.dev/"><img src="assets/waguri-mark.svg" alt="" width="17" height="19"></a> &nbsp;<sub>Desenvolvido por <a href="https://waguri.dev/">Waguri.dev</a></sub></p>
